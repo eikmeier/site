@@ -1,3 +1,27 @@
+```{=html}
+<head>
+  <meta charset="UTF-8">
+  <!-- Immediate HTTP-Equiv Meta Refresh Redirect -->
+  <meta http-equiv="refresh" content="0; url=https://eikmeier.sites.grinnell.edu">
+
+  <!-- Canonical link to signal search engines to transfer SEO indexing -->
+  <link rel="canonical" href="https://eikmeier.sites.grinnell.edu" />
+  
+  <title>Redirecting...</title>
+
+  <!-- Fallback JavaScript Redirect -->
+  <script type="text/javascript">
+    window.location.href = "https://eikmeier.sites.grinnell.edu";
+
+  </script>
+</head>
+<body>
+
+<p>This page has moved. If you are not redirected automatically, <a href="https://eikmeier.sites.grinnell.edu">click here to go to eikmeier.sites.grinnell.edu</a>.</p>
+</body>
+</html>
+```
+
 ---
 title: "Nicole Eikmeier"
 ---
