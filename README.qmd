@@ -1,0 +1,6 @@
+In the terminal:
+
+quarto render
+git add docs
+git commit -m "message here"
+git push
